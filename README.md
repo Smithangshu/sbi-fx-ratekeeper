@@ -7,13 +7,13 @@ Well, worry no more. SBI FX RateKeeper saves the daily SBI forex rates in a CSV 
 - New rates are added daily, automatically
 - Fully compatible with Microsoft Excel or Google Sheets
 
-You can easily [browse and search the rates on GitHub](https://github.com/sahilgupta/sbi_forex_rates/tree/main/csv_files):
+You can easily [browse and search the rates on GitHub](https://github.com/smithangshu/sbi-fx-ratekeeper/tree/main/csv_files):
 
-![Browse historical SBI TTBR on GitHub](https://raw.githubusercontent.com/sahilgupta/sbi_forex_rates/main/images/Browse%20historical%20SBI%20TTBR%20on%20GitHub.gif)
+![Browse historical SBI TTBR on GitHub](https://raw.githubusercontent.com/smithangshu/sbi-fx-ratekeeper/main/images/Browse%20historical%20SBI%20TTBR%20on%20GitHub.gif)
 <br/>
 
 OR download the CSV files and use with Excel or Google Sheets
-![Download historical SBI TTBR CSV](https://raw.githubusercontent.com/sahilgupta/sbi_forex_rates/main/images/Download%20historical%20SBI%20TTBR%20CSV.gif)
+![Download historical SBI TTBR CSV](https://raw.githubusercontent.com/smithangshu/sbi-fx-ratekeeper/main/images/Download%20historical%20SBI%20TTBR%20CSV.gif)
 <br/>
 
 The PDFs (saved from the SBI servers) are available in the *pdf_files/* folder. For verification, direct link to each day's PDF is also published along with the data. 
